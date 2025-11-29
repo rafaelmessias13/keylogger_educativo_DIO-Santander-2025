@@ -59,7 +59,7 @@ O script:
 
 python -m pip install pynput
 
-text
+
 
 ---
 
@@ -78,7 +78,7 @@ f.write(text)
 def on_press(key):
 key_str = None
 
-text
+
 # 1) Teclas com char normal (letras, números do topo, etc.)
 try:
     if key.char is not None:
@@ -111,24 +111,22 @@ return False
 with keyboard.Listener(on_press=on_press, on_release=on_release) as listener:
 listener.join()
 
-text
+
 
 ---
 
 ## Exemplos de saída (prints)
 
-> Ajuste os nomes das imagens conforme sua pasta real (ex.: `Prints/`).
+### 1. Log local gerado
+![Log local](Prints/Logs_local.png)
 
-### 1. Execução no terminal (exemplo textual)
+### 2. Logs preparados para envio
+![Logs enviados](Prints/Logs_enviados.png)
 
-Tecla: [2025-11-29 22:35:10] a
-Tecla: [2025-11-29 22:35:11] 1
-Tecla: [2025-11-29 22:35:12] 2
-Tecla: [2025-11-29 22:35:13] [Key.space]
-Tecla: [2025-11-29 22:35:14] 3
-Tecla: [2025-11-29 22:35:20] [Key.esc]
+### 3. Logs visualizados por e-mail
+![Logs por e-mail](Prints/Logs_email.png)
 
-text
+
 
 ### 2. Conteúdo do arquivo de log (exemplo textual)
 
@@ -140,7 +138,7 @@ text
 
 [ESC pressionado - encerrando]
 
-text
+
 
 ### 3. Prints em imagem (opcional)
 
@@ -149,7 +147,7 @@ Exemplo de referência no README:
 
 3.1. Log local gerado
 3.2. Visualização do arquivo de log
-text
+
 
 ---
 
@@ -160,7 +158,7 @@ text
 
 python keylogger_lab.py
 
-text
+
 
 3. Digite algumas teclas.
 4. Pressione **ESC** para encerrar.
